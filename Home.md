@@ -4,6 +4,8 @@ To learn more about the project, see the project's [README](https://github.com/m
 
 ## Chapters
 
+**Notice: This wiki is still very much a work in progress.**
+
 > If a chapter has a link, the page for the chapter has already been written and it's on the wiki. If the chapter doesn't have a link, it's still waiting to be created.
 
 ### General use
